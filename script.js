@@ -161,6 +161,7 @@ gltfLoader.load(
 
         // Add flower to scene
         flowerGroup.add(flower);
+        flowerGroup.rotation.x = Math.PI / 2;
 
         // Adjust camera according to model size
         camera.position.set(0, 0, 6);
