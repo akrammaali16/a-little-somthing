@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#050308">
+    <meta name="description" content="A little something, just for you.">
+
+    <title>A Little Bloom</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- 3D Flower Scene -->
+    <main id="scene-container">
+        <canvas id="flower-canvas"></canvas>
+    </main>
+
+    <!-- Main Content -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                A LITTLE GESTURE
+            </p>
+
+            <h1>
+                A little something,<br>
+                 for you.
+            </h1>
+
+            <p class="description">
+                Hope this makes you smile.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <p class="loader-text">
+                Preparing something special...
+            </p>
+
+            <div class="loader-line">
+                <div class="loader-progress"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- Main JavaScript -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
