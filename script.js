@@ -153,7 +153,7 @@ gltfLoader.load(
         flower.position.sub(center);
 
         // Normalize model scale
-        const targetSize = 3.2;
+        const targetSize = 2.7;
 
         const scale = targetSize / maxDimension;
 
@@ -301,7 +301,7 @@ canvas.addEventListener('pointermove', (event) => {
     const deltaX = event.clientX - previousPointerX;
     const deltaY = event.clientY - previousPointerY;
 
-    flowerGroup.rotation.y += deltaX * 0.01;
+    flowerGroup.rotation.y -= deltaX * 0.01;
     flowerGroup.rotation.x += deltaY * 0.01;
 
     previousPointerX = event.clientX;
